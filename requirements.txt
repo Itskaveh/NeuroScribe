@@ -1,0 +1,14 @@
+#Use Python 3.10 for this environment
+
+#Core ML Libraries - Verified compatible versions
+tensorflow==2.15.0
+tensorflowjs>=4.10.0
+numpy==1.23.5
+protobuf==3.20.3
+h5py>=3.7.0
+
+#EEG and Data Handling Libraries
+mne==1.3.0
+scikit-learn==1.2.1
+pandas==1.5.3
+pyEDFlib==0.1.33

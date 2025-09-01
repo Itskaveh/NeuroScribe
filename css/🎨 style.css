@@ -1,0 +1,17 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.keyboard-key {
+    transition: all 0.2s ease-in-out;
+}
+
+.keyboard-key:hover {
+    transform: scale(1.05);
+}
+
+.keyboard-key.active {
+    background-color: #3b82f6;
+    color: white;
+    transform: scale(1.1);
+}
