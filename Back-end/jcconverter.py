@@ -1,6 +1,6 @@
 #Strip TF-DF import manually
 #If you want to stay on Windows + new TFJS, you can edit the library so it doesn’t import TF-DF.
-#Open this file in your venv:c:\Code\neuroscribe\.venv\lib\site-packages\tensorflowjs\converters\tf_saved_model_conversion_v2.py
+#Open this file in your venv: lib\site-packages\tensorflowjs\converters\tf_saved_model_conversion_v2.py
 #Find the line: import tensorflow_decision_forests
 #Comment it out
 #Save the file
