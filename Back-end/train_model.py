@@ -3,14 +3,14 @@ import numpy as np
 import mne
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler, LabelEncoder
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Conv1D, MaxPooling1D, LSTM, Dense, Dropout, BatchNormalization
-from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau
-from tensorflow.keras.regularizers import l2
+from keras.models import Sequential
+from keras.layers import Conv1D, MaxPooling1D, LSTM, Dense, Dropout, BatchNormalization
+from keras.callbacks import EarlyStopping, ReduceLROnPlateau
+from keras.regularizers import l2
 import tensorflow as tf
 
 # --- Configuration ---
-DATA_DIR = 'C:\\Users\\itska\\Code\\neuroscribe\\Back-end\\Imagined_speech_EEG_edf\\Char'
+DATA_DIR = '.\\Back-end\\Imagined_speech_EEG_edf\\Char'
 NUM_CHANNELS = 39
 TARGET_TIMESTEPS = 1536 
 
